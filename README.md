@@ -1,4 +1,4 @@
-# API Testing Workshop Demo Repo
+# Cursor AI Agents Workshop Repo
 
 A Python project for learning how to use AI coding agents in Cursor with an API and pytest.
 
