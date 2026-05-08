@@ -17,3 +17,4 @@ def test_post_auth_login_happy_path() -> None:
     body = response.json()
     assert body["username"] == "emilys"
     assert "accessToken" in body
+    assert "refreshToken" in body
